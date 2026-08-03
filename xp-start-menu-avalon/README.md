@@ -30,19 +30,9 @@ Built on top of the Avalon Menu plasmoid and redesigned to recreate the classic 
 
 Desktop
 
-(screenshot)
+download it from repo=)
 
-Menu
 
-(screenshot)
-
-All Programs
-
-(screenshot)
-
-Comparison with Windows XP
-
-(screenshot)
 
 ---
 
